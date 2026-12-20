@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="366" viewBox="0 0 880 366" role="img" aria-label="Experience timeline">
+  <rect x="0.75" y="0.75" width="878.5" height="364.5" rx="14" fill="#000000" stroke="#262626" stroke-width="1.2"/>
+  <line x1="36" y1="46" x2="36" y2="318" stroke="#262626" stroke-width="1.2"/>
+  
+  <circle cx="36" cy="46" r="9" fill="#000000" stroke="#0A84FF" stroke-width="1.2" stroke-opacity="0.35"/><circle cx="36" cy="46" r="4.5" fill="#0A84FF"/>
+  <text x="64" y="50" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">Cybersecurity Lead</text>
+  <text x="213.8" y="50" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#A3A3A3">·  GDGoC Netaji Subhas Engineering College</text>
+  <rect x="692" y="33" width="152" height="23" rx="6" fill="#000000" stroke="#0A84FF" stroke-width="1"/>
+  <text x="768" y="48.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#0A84FF">Dec 2026 – Present</text>
+  <text x="64" y="71" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" font-weight="400" fill="#A3A3A3">Leading cybersecurity initiatives, hands-on security sessions, and peer learning.</text>
+  <line x1="64" y1="86" x2="844" y2="86" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="36" cy="114" r="9" fill="#000000" stroke="#0A84FF" stroke-width="1.2" stroke-opacity="0.35"/><circle cx="36" cy="114" r="4.5" fill="#0A84FF"/>
+  <text x="64" y="118" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">Wing Co-ordinator</text>
+  <text x="205.9" y="118" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#A3A3A3">·  Cybernix Wing, Phoenix</text>
+  <rect x="692" y="101" width="152" height="23" rx="6" fill="#000000" stroke="#0A84FF" stroke-width="1"/>
+  <text x="768" y="116.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#0A84FF">Sep 2026 – Present</text>
+  <text x="64" y="139" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" font-weight="400" fill="#A3A3A3">Organized a hackathon, CP and UI/UX contests, a blockchain seminar, 3 workshops, and Cybernix Nexus.</text>
+  <line x1="64" y1="154" x2="844" y2="154" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="36" cy="182" r="9" fill="#000000" stroke="#0A84FF" stroke-width="1.2" stroke-opacity="0.35"/><circle cx="36" cy="182" r="4.5" fill="#0A84FF"/>
+  <text x="64" y="186" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">Co-founder</text>
+  <text x="156.5" y="186" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#A3A3A3">·  CRINE</text>
+  <rect x="692" y="169" width="152" height="23" rx="6" fill="#000000" stroke="#0A84FF" stroke-width="1"/>
+  <text x="768" y="184.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#0A84FF">Jan 2026 – Present</text>
+  <text x="64" y="207" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" font-weight="400" fill="#A3A3A3">Built Studiva (2,100+ registered users, 900 peak MAU) and coordinated an 8-member team.</text>
+  <line x1="64" y1="222" x2="844" y2="222" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="36" cy="250" r="4.5" fill="#000000" stroke="#737373" stroke-width="1.5"/>
+  <text x="64" y="254" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">Full-Stack Developer Intern</text>
+  <text x="267.2" y="254" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#A3A3A3">·  Forge IT Systems</text>
+  <rect x="692" y="237" width="152" height="23" rx="6" fill="#000000" stroke="#262626" stroke-width="1"/>
+  <text x="768" y="252.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#737373">May 2026 – Sep 2026</text>
+  <text x="64" y="275" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" font-weight="400" fill="#A3A3A3">Delivered features, UX refinements, and security and stability fixes across three Next.js and FastAPI apps.</text>
+  <line x1="64" y1="290" x2="844" y2="290" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="36" cy="318" r="4.5" fill="#000000" stroke="#737373" stroke-width="1.5"/>
+  <text x="64" y="322" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">Freelance Web Developer</text>
+  <text x="255.0" y="322" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#A3A3A3">·  Crumbs O' Bliss</text>
+  <rect x="692" y="305" width="152" height="23" rx="6" fill="#000000" stroke="#262626" stroke-width="1"/>
+  <text x="768" y="320.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#737373">Jan 2026 – Apr 2026</text>
+  <text x="64" y="343" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" font-weight="400" fill="#A3A3A3">Developed a responsive, multilingual (i18n) Next.js and PostgreSQL bakery web platform.</text>
+  
+</svg>
